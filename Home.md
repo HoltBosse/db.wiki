@@ -15,5 +15,5 @@ $result = DB::exec(...);
 $result = DB::getLastInsertedId();
 
 //get the raw pdo object
-$pdo = DB::getPdo();
+$pdo = DB->getPdo();
 ```
